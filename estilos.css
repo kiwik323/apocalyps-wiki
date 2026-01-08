@@ -1,0 +1,123 @@
+body {
+  background: #f5f0e6;
+  font-family: Georgia, serif;
+  margin: 0;
+}
+
+header {
+  background: #3a2f2a;
+  color: white;
+  padding: 1rem;
+}
+
+nav a {
+  color: #ffd988;
+  text-decoration: none;
+  margin-right: .75rem;
+  font-weight: bold;
+}
+
+main {
+  padding: 2rem;
+}
+
+body {
+    background-color: #222;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+nav {
+    background: #444;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+button.borrar {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button.borrar:hover {
+    background: darkred;
+}
+button.editar {
+    background: orange;
+    color: black;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button.editar:hover {
+    background: darkorange;
+}
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+body {
+  background: radial-gradient(circle at center, #0a0a1a, #000000);
+  overflow-x: hidden;
+}
+
+.stars {
+  width: 2px;
+  height: 2px;
+  background: white;
+  position: absolute;
+  border-radius: 50%;
+  animation: fall 5s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes fall {
+  from { transform: translateY(-10vh) scale(1); }
+  to { transform: translateY(110vh) scale(0.2); }
+}
+body {
+  background:
+    url("../img/fondo.jpg"),
+    radial-gradient(circle at center, #0a0a1a, #000000);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+body {
+  font-family: 'Cinzel', serif;
+}
