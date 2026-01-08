@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=MedievalSharp&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+  <meta charset="UTF-8">
+  <title>Apocalyps</title>
+ <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <div id="fondo"></div>
+    <div id="popup" class="hidden fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center">
+  <div class="bg-white text-black p-6 rounded shadow-xl w-80 animate-[slideUp_0.4s_ease-out]">
+    <p id="popupMensaje" class="mb-4"></p>
+    <button onclick="cerrarPopup()"
+      class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700 transition">
+      Cerrar
+    </button>
+  </div>
+</div>
+
+
+    <body class="animate-[fadeIn_0.7s_ease-out_forwards]">
+
+  <header>
+    <h1>Wiki</h1>
+<nav class="bg-gray-800 text-white p-4 flex gap-6">
+  <a href="index.html" class="hover:text-yellow-300 transition">Inicio</a>
+  <a href="historia.html" class="hover:text-yellow-300 transition">Historia</a>
+  <a href="eventos.html" class="hover:text-yellow-300 transition">Eventos</a>
+
+</nav>
+<section id="intro" class="min-h-screen flex flex-col items-center justify-center text-center text-white gap-4">
+  
+  <img src="img/logo.jpg" alt="logo" class="w-60 animate-[fadeIn_1s_ease-out_forwards]" />
+
+  <h1 class="text-4xl font-bold animate-[fadeInUp_1s_ease-out_forwards]">
+    Bienvenido al Mundo de Apocalyps
+  </h1>
+
+  <p class="max-w-xl animate-[fadeInUp_1.5s_ease-out_forwards]">
+    holiwis
+  </p>
+
+  <button id="btnEntrar"
+    class="px-6 py-3 bg-purple-600 rounded text-white text-lg 
+           hover:bg-purple-700 hover:scale-105 transition-all duration-200 
+           animate-[fadeIn_2s_ease-out_forwards]">
+    Entrar
+  </button>
+
+</section>
+
+
+  </header>
+
+ <main class="p-6 text-white bg-black">
+  <h2 class="text-3xl font-bold mb-4 text-center">Bienvenido</h2>
+
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-6 leading-relaxed">
+
+    <p>
+      EL MUNDO ENTRE SANTOS Y MONSTRUOS 🌕 Año 2012 El mundo creyó haber dejado atrás a los monstruos. Las hogueras se apagaron, las espadas descansaron y los viejos templos fueron reemplazados por fronteras, gobiernos y satélites. Pero los monstruos… nunca desaparecieron. Solo aprendieron a esconderse. Durante milenios, Camelot —la tierra sin nombre, la patria de los olvidados— dio refugio a las criaturas marcadas como aberraciones: descendientes de dioses, bestias de sangre antigua, poseídos por fuerzas que los humanos no podían comprender. Allí prosperaron fantasmas del pasado: guerreros nórdicos derribados, esclavos del Olimpo rotos, chamanes celtas perseguidos. Y entre todos, un linaje imposible mantuvo viva la llama: los Pendragon. Mientras tanto, al otro lado del mundo, entre columnas de mármol y ecos de salmos, un imperio diferente surgió con la cruz por estandarte: El Vaticano, renacido tras el cataclismo que redujo a polvo a antiguos dioses. Desde allí comenzó la cacería sagrada contra los llamados “impuros”. Los ángeles no bajaron a defenderlos. Los demonios tampoco. Pero en abril del 2006, algo cambió. El recién coronado Papa San Agustín I, frente a una multitud que no era enteramente humana, rompió siglos de odio con tres palabras: “Las puertas se abren.” El Edicto de la Misericordia prometió redención… y encendió la chispa de una revolución silenciosa.
+    </p>
+
+    <p>
+   Sin embargo, el 21 de diciembre de 2011, en la noche del solsticio, el Papa cayó en un coma inexplicable. Y durante tres meses, la Iglesia calló. El 29 de marzo de 2012, San Agustín despertó. Pero los fieles juraron que sus ojos ya no eran los mismos. Lejos de Roma, la sombra de Camelot se alzaba nuevamente. Un niño de seis años, último heredero Pendragon y único sobreviviente de una masacre, tomó el trono perdido con un mensaje que heló la sangre del mundo: “No habrá impuros… ni puros. Solo hermanos. Y yo, el Rey Rojo, los conduciré a la gloria.” Ese día, dos imperios renacieron. Uno bajo la cruz. Otro bajo el estandarte de un dragón dormido. Y el mundo entendió al fin la profecía del Arcano: Tres reinos sobrevivirán. Uno de ellos elegirá el destino del mundo. El portador de Excalibur ya ha nacido. La era de esconderse ha terminado. Los monstruos vuelven a caminar entre nosotros. Y la historia, por fin, comienza.</p> quiero acomodar ese texto que no aparesca en toda la pagina sino que se distribulla en dos lineas
+    </p>
+
+  </section>
+</main>
+
+
+<script src="js/script.js"></script>
+<audio id="music" src="audio/audio.mp3"></audio>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=MedievalSharp&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div id="fondo"></div>
+    <div id="popup" class="hidden fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center">
+  <div class="bg-white text-black p-6 rounded shadow-xl w-80 animate-[slideUp_0.4s_ease-out]">
+    <p id="popupMensaje" class="mb-4"></p>
+    <button onclick="cerrarPopup()"
+      class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700 transition">
+      Cerrar
+    </button>
+  </div>
+</div>
+
+
+<body class="animate-[fadeIn_0.7s_ease-out_forwards]">
+
+<nav class="bg-gray-800 text-white p-4 flex gap-6">
+  <a href="index.html" class="hover:text-yellow-300 transition">Inicio</a>
+  <a href="historia.html" class="hover:text-yellow-300 transition">Historia</a>
+  <a href="eventos.html" class="hover:text-yellow-300 transition">Eventos</a>
+
+</nav>
+
+
+    <h1>Título de la página</h1>
+    <p>Aquí va el contenido de esta página...</p>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
